@@ -1,4 +1,0 @@
-D:/wokwi_alarm/build/CMakeFiles/host_tests.dir
-D:/wokwi_alarm/build/CMakeFiles/test.dir
-D:/wokwi_alarm/build/CMakeFiles/edit_cache.dir
-D:/wokwi_alarm/build/CMakeFiles/rebuild_cache.dir

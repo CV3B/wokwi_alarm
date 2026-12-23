@@ -1,2 +1,0 @@
-day19_alarm_threshold 1 0.0244369
----
