@@ -1,0 +1,26 @@
+mkdir -p build-avr
+avr-g++ -mmcu=atmega328p -DF_CPU=16000000UL -std=c++17 -Os -Wall -Wextra -fno-exceptions -c firmware.cpp -o build-avr/firmware.o
+avr-g++ -mmcu=atmega328p build-avr/firmware.o -o build-avr/firmware.elf
+avr-objcopy -O ihex -R .eeprom build-avr/firmware.elf build-avr/firmware.hex
+avr-size -A build-avr/firmware.elf
+build-avr/firmware.elf  :
+section                    size      addr
+.data                        18   8388864
+.text                       532         0
+.comment                     18         0
+.note.gnu.avr.deviceinfo     64         0
+.debug_aranges               96         0
+.debug_info                1632         0
+.debug_abbrev              1502         0
+.debug_line                 434         0
+.debug_str                  626         0
+.debug_line_str              92         0
+Total                      5014
+
+/c/avr-gcc-16.1.0/bin/avr-g++
+/c/avr-gcc-16.1.0/bin/avr-objcopy
+/c/avr-gcc-16.1.0/bin/avr-size
+
+avr-g++.exe (GCC) 16.1.0
+
+GNU objcopy (GNU Binutils) 2.46.1

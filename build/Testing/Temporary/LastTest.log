@@ -1,0 +1,18 @@
+Start testing: Dec 22 15:13 Västeuropa, normaltid
+----------------------------------------------------------
+1/1 Testing: day19_alarm_threshold
+1/1 Test: day19_alarm_threshold
+Command: "D:/wokwi_alarm/build/host_tests.exe"
+Directory: D:/wokwi_alarm/build
+"day19_alarm_threshold" start time: Dec 22 15:13 Västeuropa, normaltid
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"day19_alarm_threshold" end time: Dec 22 15:13 Västeuropa, normaltid
+"day19_alarm_threshold" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 22 15:13 Västeuropa, normaltid
